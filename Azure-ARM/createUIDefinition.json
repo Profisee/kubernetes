@@ -103,6 +103,14 @@
               "required": true,
               "allowedValues": [
                 {
+                  "label": "2024R2.0-win22",
+                  "value": "profiseeplatform:2024r2.0-win22"
+                },
+                {
+                  "label": "2025r0.0-win22",
+                  "value": "profiseeplatform:2025r0.0-win22"
+                },
+                {
                   "label": "2025r1.0-win22",
                   "value": "profiseeplatform:2025r1.0-win22"
                 },
