@@ -634,7 +634,7 @@ sed -i -e 's/$MEMORYLIMITSVALUE/'"$saferamvalueinkibibytes"'/g' Settings.yaml
 
 echo $"ProfiseeAnywhereConnectionString is $PROFISEEANYWHERECONNECTIONSTRING";
 echo "11"
-sed -i -e 's/$DBDataConnectionString/'"$PROFISEEANYWHERECONNECTIONSTRING"'/g' Settings.yaml
+sed -i -e 's/$ProfiseeAnywhereConnectionString/'"$PROFISEEANYWHERECONNECTIONSTRING"'/g' Settings.yaml
 
 if [ "$USEKEYVAULT" = "Yes" ]; then
 	sed -i -e 's/$USEKEYVAULT/'true'/g' Settings.yaml
