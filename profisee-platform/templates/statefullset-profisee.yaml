@@ -206,7 +206,7 @@ spec:
         - name: dataDBConnectionString
           valueFrom:
             secretKeyRef:
-                name: Profisee-Anywhere-ConnectionString
+                name: profisee-anywhere-connectionstring
                 key: ProfiseeAnywhereConnectionString             
         {{- if eq .Values.integrations.governance.provider "azurePurview" }}
         - name: ProfiseePurviewUrl
