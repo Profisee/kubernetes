@@ -203,6 +203,11 @@ spec:
             secretKeyRef:
                 name: profisee-oidc-secret
                 key: ProfiseeOidcClientSecret
+        - name: dataDBConnectionString
+          valueFrom:
+            secretKeyRef:
+                name: Profisee-Anywhere-ConnectionString
+                key: ProfiseeAnywhereConnectionString             
         {{- if eq .Values.integrations.governance.provider "azurePurview" }}
         - name: ProfiseePurviewUrl
           valueFrom:

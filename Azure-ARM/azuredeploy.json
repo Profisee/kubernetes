@@ -194,7 +194,11 @@
     "NewGuid": {
       "defaultValue": "[newGuid()]",
       "type": "String"
-    }
+    },
+    "ProfiseeAnywhereConnectionString":{
+      "defaultValue": "",
+      "type": "string"
+    }    
   },
   "variables":
   {
@@ -244,6 +248,7 @@
     "SQLServerDatabaseName":"[parameters('SQLServerDatabaseName')]",
     "SQLUSERPASSWORD":"[parameters('SQLServerPassword')]",
     "SQLUSERNAME":"[parameters('SQLServerUser')]",
+    "ProfiseeAnywhereConnectionString":"[parameters('ProfiseeAnywhereConnectionString')]",
 
     "StorageAccountCreateNew" : "[parameters('StorageAccountCreateNew')]",
     "StorageAccountName":"[parameters('StorageAccountName')]",
@@ -268,6 +273,7 @@
     "PurviewClientId":"[parameters('PurviewClientId')]",
     "PurviewClientSecret":"[parameters('PurviewClientSecret')]",
     "PurviewTenantID":"[parameters('PurviewTenantID')]",
+    // "PurviewAccountResourceGroup":"[parameters('PurviewAccountResourceGroup')]",
     "AlationUrl":"[parameters('AlationUrl')]",
     "AlationUsername":"[parameters('AlationUsername')]",
     "AlationPassword":"[parameters('AlationPassword')]"
@@ -874,6 +880,10 @@
                       "name": "INFRAADMINACCOUNT",
                       "value": "[variables('InfraAdminAccount')]"
                     },
+                    {
+                      "name": "PROFISEEANYWHERECONNECTIONSTRING",
+                      "value": "[variables('ProfiseeAnywhereConnectionString')]"
+                    },                    
                     {
                       "name": "WINDOWSNODEVERSION",
                       "value": "[variables('WindowsNodeVersion')]"

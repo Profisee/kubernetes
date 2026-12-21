@@ -3,7 +3,7 @@
     "contentVersion": "1.0.0.0",
     "parameters": {
         "ProfiseeVersion": {
-            "value": "profiseeplatform:2026r1.0-win22"
+            "value": "profiseeplatform:2026r4.0-win25"
         },
         "ProfiseeAdminUserAccount": {
             "value": ""
@@ -163,6 +163,9 @@
             "value": ""
         },
         "PricingTier":{
+            "value": ""
+        },
+        "ProfiseeAnywhereConnectionString":{
             "value": ""
         }
     }

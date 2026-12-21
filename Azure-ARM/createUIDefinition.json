@@ -833,7 +833,20 @@
               "validationMessage": ""
             },
             "visible": true
-          }
+          },
+          {
+          "name": "ProfiseeAnywhereConnectionString",
+          "type": "Microsoft.Common.TextBox",
+          "label": "Profisee Anywhere Connection String",
+          "defaultValue": "",
+          "toolTip": "Profisee Anywhere Connection String",
+          "constraints": {
+            "required": false,
+            "regex": "",
+            "validationMessage": ""
+          },
+          "visible": true
+         }           
         ]
       },
       {
